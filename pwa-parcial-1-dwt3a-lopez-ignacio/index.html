@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de tareas | DaVinci</title>
+    <script src="js/app.js" defer></script>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="shortcut icon" href="img/icons/icon-72x72.png" type="image/x-icon">
+</head>
+
+<body id="tareas">
+    <section>
+        <h1>
+            Tareas de Da Vinci
+        </h1>
+
+        <div>
+            <form action="#" method="post" id="formulario">
+                <div class="cajaForm">
+                    <div class="cajaSelect">
+                        <label for="selectMaterias" class="labelSelect">
+                            Elegí la materia correspondiente
+                        </label>
+                        <select name="materias" id="selectMaterias" class="inputSelect">
+                            <option value="0" selected>Programación 2</option>
+                            <option value="1">Aplicaciones Web Progresivas</option>
+                            <option value="2">Aplicaciones para Dispositivos Móviles</option>
+                            <option value="3">Programación con Entornos de Trabajo</option>
+                            <option value="4">Emprendimiento de Negocios</option>
+                            <option value="5">Sistemas Operativos</option>
+                        </select>
+                    </div>
+                    <div id="cajaInput" class="cajaInput">
+                        <label for="inputTarea" class="labelInput">
+                            Escribí tu siguiente tarea
+                        </label>
+                        <input id="inputTarea" type="text" class="inputTarea">
+                    </div>
+                </div>
+                <button type="submit" id="botonEnviar">
+                    Enviar
+                </button>
+            </form>
+
+            <div class="bloque-materia" id="0">
+                <h3>
+                    Programación 2
+                </h3>
+            </div>
+
+            <div class="bloque-materia" id="1">
+                <h3>
+                    Aplicaciones Web Progresivas
+                </h3>
+            </div>
+
+            <div class="bloque-materia" id="2">
+                <h3>
+                    Aplicaciones para Dispositivos Móviles
+                </h3>
+            </div>
+
+            <div class="bloque-materia" id="3">
+                <h3>
+                    Programación con Entornos de Trabajo
+                </h3>
+            </div>
+
+            <div class="bloque-materia" id="4">
+                <h3>
+                    Emprendimiento de Negocios
+                </h3>
+            </div>
+
+            <div class="bloque-materia" id="5">
+                <h3>
+                    Sistemas Operativos
+                </h3>
+            </div>
+
+        </div>
+    </section>
+</body>
+
+</html>
